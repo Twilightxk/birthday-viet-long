@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08091d" />
+    <title>Màn kết thúc · Đàm Việt Long</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="finale">
+    <video
+      class="galaxy-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+    >
+      <source src="assets/galaxy-background.mp4" type="video/mp4" />
+    </video>
+    <div class="video-shade" aria-hidden="true"></div>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="nebula n1"></div>
+    <div class="nebula n2"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">✦ COSMIC BIRTHDAY EXPERIENCE</a>
+      <button class="pill" id="musicBtn" type="button">♫ Phát bài hát</button>
+    </header>
+    <nav class="page-nav" aria-label="Điều hướng các trang">
+      <a href="index.html" data-page="home">Trang chủ</a>
+      <a href="cake.html" data-page="cake">Bánh kem & Quà</a>
+      <a href="memory.html" data-page="memory">Album ảnh</a>
+      <a href="letter.html" data-page="letter">Thư chúc mừng</a>
+      <a href="finale.html" data-page="finale">Pháo hoa</a>
+    </nav>
+    <div class="music-modal" id="songModal" aria-label="Trình phát nhạc">
+      <div class="music-modal-head">
+        ♫ Như Một Người Rưng
+        <button id="closeSong" aria-label="Đóng trình phát">×</button>
+      </div>
+      <audio
+        id="bgMusic"
+        src="assets/nhu-mot-nguoi-rung.mp3"
+        controls
+        autoplay
+        loop
+        preload="auto"
+      ></audio>
+      <div class="music-note">
+        Nhạc sẽ tự phát nếu trình duyệt cho phép. Nếu chưa phát, hãy nhấn nút
+        Phát bài hát.
+      </div>
+    </div>
+    <main class="page-main">
+      <section class="final" id="final">
+        <canvas id="fireworks"></canvas>
+        <div class="hero-content">
+          <div class="eyebrow">04 · The universe celebrates you</div>
+          <h2>Shine on, Việt Long!</h2>
+          <p>
+            Chúc em zai tuổi 19 rực rỡ như những vì sao, vững vàng trước thử
+            thách, gặp thật nhiều may mắn và luôn giữ được nụ cười của mình.
+          </p>
+          <button class="cta" id="moreFireworks">Tạo thêm pháo hoa ✨</button>
+          <div class="footer">MADE WITH ✦ FOR ĐÀM VIỆT LONG · 27.12.2007</div>
+        </div>
+      </section>
+      <section
+        aria-label="Trang sinh nhật đặc biệt"
+        class="image-ending"
+        id="surprise-page"
+      >
+        <div class="image-ending-frame">
+          <img
+            alt="Trang chúc mừng sinh nhật Đàm Việt Long với phong cách Galaxy Fantasy"
+            src="assets/birthday-ending.webp"
+          />
+          <div class="image-ending-actions">
+            <button
+              class="pill"
+              onclick="
+                document
+                  .querySelector('#home')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              ↟ Về đầu trang
+            </button>
+            <button
+              class="pill"
+              onclick="
+                document
+                  .querySelector('#final')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              ✦ Xem lại lời chúc
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08091d" />
+    <title>Bánh kem và hộp quà · Đàm Việt Long</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="cake">
+    <video
+      class="galaxy-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+    >
+      <source src="assets/galaxy-background.mp4" type="video/mp4" />
+    </video>
+    <div class="video-shade" aria-hidden="true"></div>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="nebula n1"></div>
+    <div class="nebula n2"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">✦ COSMIC BIRTHDAY EXPERIENCE</a>
+      <button class="pill" id="musicBtn" type="button">♫ Phát bài hát</button>
+    </header>
+    <nav class="page-nav" aria-label="Điều hướng các trang">
+      <a href="index.html" data-page="home">Trang chủ</a>
+      <a href="cake.html" data-page="cake">Bánh kem & Quà</a>
+      <a href="memory.html" data-page="memory">Album ảnh</a>
+      <a href="letter.html" data-page="letter">Thư chúc mừng</a>
+      <a href="finale.html" data-page="finale">Pháo hoa</a>
+    </nav>
+    <div class="music-modal" id="songModal" aria-label="Trình phát nhạc">
+      <div class="music-modal-head">
+        ♫ Như Một Người Rưng
+        <button id="closeSong" aria-label="Đóng trình phát">×</button>
+      </div>
+      <audio
+        id="bgMusic"
+        src="assets/nhu-mot-nguoi-rung.mp3"
+        controls
+        autoplay
+        loop
+        preload="auto"
+      ></audio>
+      <div class="music-note">
+        Nhạc sẽ tự phát nếu trình duyệt cho phép. Nếu chưa phát, hãy nhấn nút
+        Phát bài hát.
+      </div>
+    </div>
+    <main class="page-main">
+      <section id="cake-section">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">01 · Make a wish</div>
+            <h2>Thắp sáng điều ước</h2>
+            <p>
+              Một chiếc bánh nhỏ giữa dải ngân hà. Hãy nhắm mắt, ước một điều
+              thật đẹp nhé!
+            </p>
+          </div>
+          <div class="cake-layout">
+            <div class="panel cake-card">
+              <div class="luxury-celebration">
+                <div class="cake-stage">
+                  <span class="cake-spark" style="left: 8%; top: 20%">✧</span
+                  ><span
+                    class="cake-spark"
+                    style="right: 9%; top: 24%; animation-delay: 0.5s"
+                    >✦</span
+                  ><span
+                    class="cake-spark"
+                    style="left: 25%; bottom: 4%; animation-delay: 0.8s"
+                    >✧</span
+                  >
+                  <div class="cake-pedestal"></div>
+                  <div class="cake" id="cake">
+                    <div class="cake-tier tier-bottom">
+                      <i class="drip d1"></i><i class="drip d2"></i
+                      ><i class="drip d3"></i><i class="drip d4"></i
+                      ><span class="cake-star">✦</span>
+                    </div>
+                    <div class="cake-tier tier-middle">
+                      <span class="cake-pearl p1"></span
+                      ><span class="cake-pearl p2"></span
+                      ><span class="cake-pearl p3"></span>
+                    </div>
+                    <div class="cake-tier tier-top">
+                      <span class="cake-emblem">✧</span>
+                    </div>
+                    <div class="cake-crown">♕</div>
+                    <div class="candle c1"><i class="flame"></i></div>
+                    <div class="candle c2"><i class="flame"></i></div>
+                    <div class="candle c3"><i class="flame"></i></div>
+                  </div>
+                </div>
+                <div class="gift-area">
+                  <div class="gift-glow"></div>
+                  <div
+                    aria-label="Mở hộp quà sinh nhật"
+                    class="gift-box"
+                    id="giftBox"
+                    role="button"
+                    tabindex="0"
+                  >
+                    <div class="gift-lid"><span class="gift-bow">✧</span></div>
+                    <div class="gift-body">
+                      <span class="gift-ribbon-v"></span
+                      ><span class="gift-ribbon-h"></span
+                      ><span class="gift-seal">V</span>
+                    </div>
+                    <div class="gift-sparkle gs1">✦</div>
+                    <div class="gift-sparkle gs2">✧</div>
+                  </div>
+                  <div class="gift-caption" id="giftCaption">
+                    A LITTLE SURPRISE FOR YOU
+                  </div>
+                </div>
+              </div>
+              <div class="cake-controls" id="cakeControls">
+                Thổi nến để gửi điều ước vào vũ trụ, hoặc mở hộp quà bí mật nhé.
+              </div>
+              <div class="actions">
+                <button class="cta" id="blowBtn">✧ Thổi nến</button
+                ><button class="secondary" id="relightBtn">Thắp nến lại</button
+                ><button class="secondary" id="openGiftBtn">
+                  🎁 Mở hộp quà
+                </button>
+              </div>
+              <div aria-live="polite" class="gift-message" id="giftMessage">
+                <span>✦</span
+                ><strong>Một món quà dành riêng cho em zai!</strong>
+                <p>
+                  Chúc tuổi 19 của em đầy ắp niềm vui, may mắn và những điều bất
+                  ngờ thật đẹp.
+                </p>
+              </div>
+            </div>
+            <div class="panel info-card">
+              <div class="eyebrow">THE BIRTHDAY STAR</div>
+              <h3>Đàm Việt Long</h3>
+              <p>
+                Chúc em zai có một tuổi mới thật nhiều năng lượng, những trải
+                nghiệm đáng nhớ và đủ can đảm để theo đuổi mọi điều mình mong
+                muốn.
+              </p>
+              <div class="stat">
+                <span>Ngày đặc biệt</span><strong>27 · 12 · 2007</strong>
+              </div>
+              <div class="stat">
+                <span>Tuổi mới trong năm 2026</span><strong>19 tuổi</strong>
+              </div>
+              <div class="stat">
+                <span>Trạng thái</span><strong>Đang tỏa sáng ✦</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

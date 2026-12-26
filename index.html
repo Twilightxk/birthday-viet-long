@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08091d" />
+    <title>Happy Birthday · Đàm Việt Long</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="home">
+    <video
+      class="galaxy-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+    >
+      <source src="assets/galaxy-background.mp4" type="video/mp4" />
+    </video>
+    <div class="video-shade" aria-hidden="true"></div>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="nebula n1"></div>
+    <div class="nebula n2"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">✦ COSMIC BIRTHDAY EXPERIENCE</a>
+      <button class="pill" id="musicBtn" type="button">♫ Phát bài hát</button>
+    </header>
+    <nav class="page-nav" aria-label="Điều hướng các trang">
+      <a href="index.html" data-page="home">Trang chủ</a>
+      <a href="cake.html" data-page="cake">Bánh kem & Quà</a>
+      <a href="memory.html" data-page="memory">Album ảnh</a>
+      <a href="letter.html" data-page="letter">Thư chúc mừng</a>
+      <a href="finale.html" data-page="finale">Pháo hoa</a>
+    </nav>
+    <div class="music-modal" id="songModal" aria-label="Trình phát nhạc">
+      <div class="music-modal-head">
+        ♫ Như Một Người Rưng
+        <button id="closeSong" aria-label="Đóng trình phát">×</button>
+      </div>
+      <audio
+        id="bgMusic"
+        src="assets/nhu-mot-nguoi-rung.mp3"
+        controls
+        autoplay
+        loop
+        preload="auto"
+      ></audio>
+      <div class="music-note">
+        Nhạc sẽ tự phát nếu trình duyệt cho phép. Nếu chưa phát, hãy nhấn nút
+        Phát bài hát.
+      </div>
+    </div>
+    <main class="page-main">
+      <section class="hero" id="home">
+        <div class="orbit"></div>
+        <div class="hero-content">
+          <div class="eyebrow">A little universe, just for you</div>
+          <h1>Happy Birthday<br />Việt Long</h1>
+          <p>
+            Hôm nay, vũ trụ có thêm một lý do để tỏa sáng.<br />Một ngày đặc
+            biệt dành riêng cho một người bạn đặc biệt.
+          </p>
+          <a class="cta" href="cake.html"
+            >Bắt đầu chuyến du hành <span>✦</span></a
+          >
+        </div>
+        <div class="scrollhint">
+          Chọn từng mục trên thanh điều hướng để bắt đầu khám phá ✦
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
